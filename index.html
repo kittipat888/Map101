@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b279593dd8c3c889f283c5b83b628318 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b279593dd8c3c889f283c5b83b628318" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b279593dd8c3c889f283c5b83b628318 = L.map(
+                "map_b279593dd8c3c889f283c5b83b628318",
+                {
+                    center: [20.045051, 99.893643],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 17,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_85d79e4820d36e50f3cd5f8e24887329 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_85d79e4820d36e50f3cd5f8e24887329.addTo(map_b279593dd8c3c889f283c5b83b628318);
+        
+    
+            var marker_dbec0243bec36138cdd9e97bb01dfe78 = L.marker(
+                [20.045072, 99.894799],
+                {
+}
+            ).addTo(map_b279593dd8c3c889f283c5b83b628318);
+        
+    
+            var icon_c368bfff5da01864825b885c573f1471 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_01bd26dfe33f6b329263b0c7dcafc852 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5635a1a9b9e96378b97a86fc242d018 = $(`<div id="html_d5635a1a9b9e96378b97a86fc242d018" style="width: 100.0%; height: 100.0%;">ลานสมเด็จย่า</div>`)[0];
+                popup_01bd26dfe33f6b329263b0c7dcafc852.setContent(html_d5635a1a9b9e96378b97a86fc242d018);
+            
+        
+
+        marker_dbec0243bec36138cdd9e97bb01dfe78.bindPopup(popup_01bd26dfe33f6b329263b0c7dcafc852)
+        ;
+
+        
+    
+    
+            marker_dbec0243bec36138cdd9e97bb01dfe78.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dbec0243bec36138cdd9e97bb01dfe78.setIcon(icon_c368bfff5da01864825b885c573f1471);
+            
+    
+            var marker_70968dea5a7f72e94f76d9dd8396ebef = L.marker(
+                [20.043804, 99.884055],
+                {
+}
+            ).addTo(map_b279593dd8c3c889f283c5b83b628318);
+        
+    
+            var icon_c599bb889c93a3fb0d6c9c5ee8db1aa1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "dharmachakra",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_789d3d829704fcc6bae17d0455a84975 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc530653e224905d69322465f653e528 = $(`<div id="html_cc530653e224905d69322465f653e528" style="width: 100.0%; height: 100.0%;">ถนนต้นไม้</div>`)[0];
+                popup_789d3d829704fcc6bae17d0455a84975.setContent(html_cc530653e224905d69322465f653e528);
+            
+        
+
+        marker_70968dea5a7f72e94f76d9dd8396ebef.bindPopup(popup_789d3d829704fcc6bae17d0455a84975)
+        ;
+
+        
+    
+    
+            marker_70968dea5a7f72e94f76d9dd8396ebef.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_70968dea5a7f72e94f76d9dd8396ebef.setIcon(icon_c599bb889c93a3fb0d6c9c5ee8db1aa1);
+            
+    
+            var marker_692a506996b65d974fc5b7979f346fd9 = L.marker(
+                [20.045039, 99.892818],
+                {
+}
+            ).addTo(map_b279593dd8c3c889f283c5b83b628318);
+        
+    
+            var icon_ea2a992941305f5682960cb93ec6ae17 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aec5be98a04fb45a9d9510ea73eab4e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72d6ecce5d06cb35b573f5af4b56e760 = $(`<div id="html_72d6ecce5d06cb35b573f5af4b56e760" style="width: 100.0%; height: 100.0%;">ลานดาว</div>`)[0];
+                popup_aec5be98a04fb45a9d9510ea73eab4e0.setContent(html_72d6ecce5d06cb35b573f5af4b56e760);
+            
+        
+
+        marker_692a506996b65d974fc5b7979f346fd9.bindPopup(popup_aec5be98a04fb45a9d9510ea73eab4e0)
+        ;
+
+        
+    
+    
+            marker_692a506996b65d974fc5b7979f346fd9.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_692a506996b65d974fc5b7979f346fd9.setIcon(icon_ea2a992941305f5682960cb93ec6ae17);
+            
+    
+            var marker_3513f90b0b34be03e08f9d21fcf06ed0 = L.marker(
+                [20.045077, 99.902238],
+                {
+}
+            ).addTo(map_b279593dd8c3c889f283c5b83b628318);
+        
+    
+            var icon_6e79d0547845ee49532eb3344d479e11 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "skull",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b2dd66edc546fc2ae75cfbe768a18d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a9a64ee3ca28c5a06abf2ebc5886c28 = $(`<div id="html_2a9a64ee3ca28c5a06abf2ebc5886c28" style="width: 100.0%; height: 100.0%;">ดอยแง่ม</div>`)[0];
+                popup_8b2dd66edc546fc2ae75cfbe768a18d8.setContent(html_2a9a64ee3ca28c5a06abf2ebc5886c28);
+            
+        
+
+        marker_3513f90b0b34be03e08f9d21fcf06ed0.bindPopup(popup_8b2dd66edc546fc2ae75cfbe768a18d8)
+        ;
+
+        
+    
+    
+            marker_3513f90b0b34be03e08f9d21fcf06ed0.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3513f90b0b34be03e08f9d21fcf06ed0.setIcon(icon_6e79d0547845ee49532eb3344d479e11);
+            
+    
+            var layer_control_67ec903c8379df8adfd9e9687196a4c4_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_85d79e4820d36e50f3cd5f8e24887329,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_67ec903c8379df8adfd9e9687196a4c4 = L.control.layers(
+                layer_control_67ec903c8379df8adfd9e9687196a4c4_layers.base_layers,
+                layer_control_67ec903c8379df8adfd9e9687196a4c4_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_b279593dd8c3c889f283c5b83b628318);
+
+        
+</script>
+</html>
